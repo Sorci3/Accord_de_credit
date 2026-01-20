@@ -52,7 +52,7 @@ PROJET-CREDIT-SCORING/
 ├── 📂 model/                        # Artefact final
 ├── 📂 mlruns/                       # Base de données de tracking (Logs)
 ├── Dockerfile                      # Fichier de mise en place Docker
-└── requirements.txt                # Liste des dépendances (pip)
+└── requirements.txt                # Liste des dépendances (pip) 
 ```
 
 
